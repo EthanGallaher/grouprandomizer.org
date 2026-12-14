@@ -1,1 +1,0 @@
-Upload the ZIP contents to the root of your existing GitHub Pages repository, replacing index.html and the previous local-edition ZIP. Keep the icon files in place. Export a backup of your existing class data before updating.
