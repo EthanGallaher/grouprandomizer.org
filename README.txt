@@ -1,1 +1,0 @@
-V64: Moved Take the setup tutorial to the top of the Getting Started dialog, immediately below its title. No application data or sync changes. Upload index.html and sw.js. Do not clear browser storage.
