@@ -1,7 +1,9 @@
-ClassEngaged V0.46
+ClassEngaged V0.48 — icon refresh only
 
-Deploy index.html, classengaged.webmanifest and the entire ce-icons folder together in the existing website directory. Keep the current site address and browser profile. Export a backup before changing devices or reinstalling.
+Upload the contents of this ZIP into the same existing website directory, replacing existing files with matching names. In particular replace the root favicon.ico and apple-touch-icon*.png files. Keep the ce-icons-v048 directory and manifest alongside index.html. The old ce-icons directory is included for compatibility with older cached pages. If your website is served from a subdirectory, an older favicon at the origin root may need to be replaced separately by the site administrator.
 
-Install from the live HTTPS website. On iPad use Safari Share > Add to Home Screen, and Open as Web App if offered. On Chrome/Edge use Install App or the browser menu; on Mac Safari use Add to Dock. Existing installed shortcuts may retain the old icon until removed and recreated; back up first.
+Keep the existing URL and browser profile. Export a backup before changing devices or reinstalling. Do NOT clear Safari history or website data to refresh the icon. Once the updated site is live, close the old iPad tab, open the site in a new tab, and reload. Safari may still retain a cached tab icon for a time. Installed home-screen icons may require recreating the shortcut; back up first. No service worker or offline cache added or removed.
 
-No service worker or offline caching added. Installation may be restricted by school policies. The PowerSchool edition is an integration HTML build, not an installable SIS plugin ZIP; deploy only with district authorization and validate portal sign-in and asset paths.
+The PowerSchool edition is an integration HTML build, not a validated installable SIS plugin. Deploy with district authorization only.
+
+The ordinary favicon and desktop icon now have transparent rounded corners. Apple touch icons remain opaque with extra inset artwork so iPadOS can apply its native rounded mask. The maskable icon retains its safe zone.
