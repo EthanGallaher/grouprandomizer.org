@@ -1,0 +1,7 @@
+ClassEngaged V0.46
+
+Deploy index.html, classengaged.webmanifest and the entire ce-icons folder together in the existing website directory. Keep the current site address and browser profile. Export a backup before changing devices or reinstalling.
+
+Install from the live HTTPS website. On iPad use Safari Share > Add to Home Screen, and Open as Web App if offered. On Chrome/Edge use Install App or the browser menu; on Mac Safari use Add to Dock. Existing installed shortcuts may retain the old icon until removed and recreated; back up first.
+
+No service worker or offline caching added. Installation may be restricted by school policies. The PowerSchool edition is an integration HTML build, not an installable SIS plugin ZIP; deploy only with district authorization and validate portal sign-in and asset paths.
